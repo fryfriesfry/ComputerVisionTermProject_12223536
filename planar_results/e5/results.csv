@@ -1,0 +1,16 @@
+mode,frame,valid,holes
+bilinear,0,344208,0
+bilinear,1,198062,0
+bilinear,2,368518,0
+bilinear,3,3247888,0
+bilinear,union,3634002,0
+nearest,0,344208,0
+nearest,1,198062,0
+nearest,2,368518,0
+nearest,3,3247888,0
+nearest,union,3634002,0
+forward,0,344208,9540
+forward,1,198062,0
+forward,2,368518,18059
+forward,3,3247888,2656118
+forward,union,3634002,2629883
